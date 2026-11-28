@@ -168,7 +168,9 @@
   var TRIALS = {
     ig: "9f1a8de7-8a78-40ff-8d8d-05e3b269b9a6",
     x:  "dbd39476-4cd2-4b80-be2c-820704d40d3c",
-    tt: "3973843a-2d44-48ae-b735-f6e83a04bfd3"
+    tt: "3973843a-2d44-48ae-b735-f6e83a04bfd3",
+    rd: "036e258e-d52e-4dd4-a47f-a1df5a41b376",  // linkpage-reddit, 2026-11-28
+    th: "99da6dee-bc99-47af-a455-e6fe31433fc8"   // linkpage-threads, 2026-11-28
   };
   var DEFAULT_TRIAL = "282358af-5f44-4910-aeaa-72c37f2d33e1";  // bio-and-linkpage-2026-09
   // Referrer fallback, so attribution does not depend on every bio link being
@@ -180,7 +182,9 @@
     [/(^|\.)instagram\.com$/, "ig"],
     [/(^|\.)tiktok\.com$/,    "tt"],
     [/(^|\.)(x|twitter)\.com$/, "x"],
-    [/(^|\.)t\.co$/,          "x"]
+    [/(^|\.)t\.co$/,          "x"],
+    [/(^|\.)reddit\.com$/,    "rd"],
+    [/(^|\.)threads\.(net|com)$/, "th"]
   ];
   function fromReferrer() {
     if (!document.referrer) return null;
